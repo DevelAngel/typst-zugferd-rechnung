@@ -1,14 +1,14 @@
 #import "@preview/invoice-pro:0.6.0": *
 #import "@preview/spreet:0.2.0"
 
-// Spalten im Blatt "Positionen" (A = 0)
-#let sp-lieferdatum = 0
-#let sp-text = 1
+// Spalten im Blatt "Positionen" (A = 0, G = 6)
+#let sp-lieferdatum = 0 // Datum
+#let sp-ust = 1 // Prozent
 #let sp-menge = 2
 #let sp-einheit = 3
-#let sp-preis = 4
-#let sp-ust = 5
-#let sp-herkunft = 6
+#let sp-text = 4
+#let sp-herkunft = 5
+#let sp-preis = 6 // Währung in EUR
 
 #let einheiten = (
   "Stk": "H87",
